@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | EcoRuta</title>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Google Maps API -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBBfVSv2qLtmybdvZ7-WDWb19uchHum1Ko&libraries=places"></script>
+
+    <!-- AI Classification (TensorFlow + Teachable Machine) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.3.1/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+</head>
+<body class="dashboard-container">
+
+    <!-- TOP BAR (Mobile/Tablet mandatory) -->
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <button id="mobile-menu-open" class="btn-icon">
+                <i data-lucide="menu"></i>
+            </button>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i data-lucide="leaf"></i>
+                </div>
+                <span class="logo-text">EcoRuta</span>
+            </div>
+        </div>
+        <div class="top-bar-right">
+            <div id="top-bar-avatar" class="user-avatar-mini" data-view="profile">
+                <i data-lucide="user"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- SIDEBAR OVERLAY -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="dashboard-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i data-lucide="leaf"></i>
+                </div>
+                <span class="logo-text">EcoRuta</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+            <div class="menu-item active" data-view="home">
+                <i data-lucide="home"></i>
+                <span>Inicio</span>
+            </div>
+            <div class="menu-item" data-view="scan">
+                <i data-lucide="camera"></i>
+                <span>Escanear Residuos</span>
+            </div>
+            <div class="menu-item" data-view="rewards">
+                <i data-lucide="award"></i>
+                <span>Recompensas</span>
+            </div>
+            <div class="menu-item" data-view="map">
+                <i data-lucide="map"></i>
+                <span>Mapa</span>
+            </div>
+            <div class="menu-item" data-view="profile">
+                <i data-lucide="user"></i>
+                <span>Perfil</span>
+            </div>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="menu-item" id="sidebar-logout">
+                <i data-lucide="log-out"></i>
+                <span>Cerrar sesión</span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="dashboard-content">
+        <!-- Content will be injected here by dashboard.js -->
+        <div class="loading-state">
+            <p>Cargando dashboard...</p>
+        </div>
+    </main>
+
+    <!-- GLOBAL PROFILE MODAL -->
+    <div class="profile-modal-overlay" id="profile-modal-overlay">
+        <div class="profile-modal-container">
+            <div class="profile-modal-header">
+                <h3 id="profile-modal-title">Título</h3>
+                <button class="btn-icon" id="profile-modal-close"><i data-lucide="x"></i></button>
+            </div>
+            <div class="profile-modal-body" id="profile-modal-body">
+                <!-- Content will be injected here dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

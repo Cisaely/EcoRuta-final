@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO -->
+    <title>EcoRuta | Reciclaje Inteligente con IA</title>
+    <meta name="description" content="Plataforma de reciclaje con inteligencia artificial que ayuda a clasificar residuos y fomentar el cuidado ambiental.">
+    <meta name="keywords" content="reciclaje, medio ambiente, inteligencia artificial, sostenibilidad, basura, tecnología verde">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i data-lucide="leaf"></i>
+                </div>
+                <span class="logo-text">EcoRuta</span>
+            </div>
+            
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#como-funciona">Cómo funciona</a></li>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#equipo">Equipo</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-auth" id="header-auth">
+                <a href="login.html" class="btn-text">Iniciar sesión</a>
+                <a href="register.html" class="btn btn-primary">Registrarse</a>
+            </div>
+            
+            <button class="mobile-toggle" aria-label="Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="inicio" class="hero">
+            <div class="container split-grid">
+                <div class="hero-text reveal">
+                    <span class="badge">Evolución en Reciclaje</span>
+                    <h1>Recicla inteligente con <span class="highlight">EcoRuta</span></h1>
+                    <p class="subtitle">Identifica residuos, aprende a reciclar correctamente y gana recompensas por tu impacto ambiental diario.</p>
+                    <div class="hero-btns">
+                        <a href="register.html" class="btn btn-primary" id="hero-cta">Comenzar ahora <i data-lucide="arrow-right"></i></a>
+                        <a href="#como-funciona" class="btn btn-outline">Ver cómo funciona</a>
+                    </div>
+                </div>
+                <div class="hero-image reveal">
+                    <img src="img/img-principal-a-izquierda.png" alt="EcoRuta App en uso">
+                </div>
+            </div>
+        </section>
+
+        <!-- IMPACT BAR (REFAC) -->
+        <section class="impact-bar">
+            <div class="container">
+                <div class="impact-grid reveal">
+                    <div class="impact-card">
+                        <h3 class="counter" data-target="0">0</h3>
+                        <p>Residuos escaneados</p>
+                    </div>
+                    <div class="impact-card">
+                        <h3 class="counter" data-target="0">0</h3>
+                        <p>EcoPuntos</p>
+                    </div>
+                    <div class="impact-card">
+                        <h3 class="counter" data-target="0">0</h3>
+                        <p>kg CO₂ ahorrado</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS (REFAC) -->
+        <section id="como-funciona" class="section-padding bg-light">
+            <div class="container">
+                <div class="text-center mb-60 reveal">
+                    <h2 class="section-title">Cómo funciona</h2>
+                    <p class="section-subtitle">Tecnología de vanguardia para simplificar tu reciclaje habitual.</p>
+                </div>
+                
+                <div class="how-it-works-grid">
+                    <div class="tech-card reveal" style="transition-delay: 0.1s;">
+                        <div class="tech-card-image">
+                            <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&q=80&w=800" alt="Subir foto">
+                        </div>
+                        <div class="tech-card-content">
+                            <h3>1. Sube una foto</h3>
+                            <p>Captura una imagen del residuo desde nuestra aplicación móvil de forma instantánea.</p>
+                        </div>
+                    </div>
+                    <div class="tech-card reveal" style="transition-delay: 0.2s;">
+                        <div class="tech-card-image">
+                            <img src="img/img-personal-de-acopio-parado-frente-capion-de-reciclaje-que-dice-ecoruta.png" alt="Análisis IA">
+                        </div>
+                        <div class="tech-card-content">
+                            <h3>2. La IA clasifica</h3>
+                            <p>Nuestros algoritmos analizan el material y determinan el proceso de reciclado óptimo.</p>
+                        </div>
+                    </div>
+                    <div class="tech-card reveal" style="transition-delay: 0.3s;">
+                        <div class="tech-card-image">
+                            <img src="https://images.unsplash.com/photo-1554224155-1696413565d3?auto=format&fit=crop&q=80&w=800" alt="Gana recompensas">
+                        </div>
+                        <div class="tech-card-content">
+                            <h3>3. Recibe beneficios</h3>
+                            <p>Acumula puntos por cada acción positiva y canjéalos por beneficios reales.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BENEFITS (CAROUSEL) -->
+        <section id="beneficios" class="section-padding">
+            <div class="container">
+                <div class="text-center mb-60 reveal">
+                    <h2 class="section-title">Beneficios</h2>
+                </div>
+                
+                <div class="carousel-container reveal">
+                    <div class="carousel-track" id="benefits-track">
+                        <!-- Card 1 -->
+                        <div class="carousel-item">
+                            <div class="benefit-card">
+                                <div class="benefit-img">
+                                    <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=600" alt="Reciclaje fácil">
+                                </div>
+                                <div class="benefit-body">
+                                    <h4>Reciclaje fácil</h4>
+                                    <p>Identificación automática de materiales sin necesidad de conocimientos previos.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="carousel-item">
+                            <div class="benefit-card">
+                                <div class="benefit-img">
+                                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=600" alt="Impacto ambiental">
+                                </div>
+                                <div class="benefit-body">
+                                    <h4>Impacto Real</h4>
+                                    <p>Mide la reducción de tu huella de carbono de forma precisa y transparente.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="carousel-item">
+                            <div class="benefit-card">
+                                <div class="benefit-img">
+                                    <img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?auto=format&fit=crop&q=80&w=600" alt="Recompensas">
+                                </div>
+                                <div class="benefit-body">
+                                    <h4>EcoPoints</h4>
+                                    <p>Convierte tus residuos en valor real canjeable en nuestra red de partners.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="carousel-item">
+                            <div class="benefit-card">
+                                <div class="benefit-img">
+                                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=600" alt="Tecnología">
+                                </div>
+                                <div class="benefit-body">
+                                    <h4>Inteligencia Artificial</h4>
+                                    <p>Tecnología en constante evolución para un planeta más sostenible.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-nav">
+                        <button class="carousel-btn prev" data-carousel="benefits-track"><i data-lucide="arrow-left"></i></button>
+                        <button class="carousel-btn next" data-carousel="benefits-track"><i data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- WHY CHOOSE US (CAROUSEL) -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="text-center mb-60 reveal">
+                    <h2 class="section-title">¿Por qué elegirnos?</h2>
+                </div>
+                
+                <div class="carousel-container reveal no-carousel-desktop">
+                    <div class="carousel-track" id="why-track">
+                        <div class="carousel-item">
+                            <div class="benefit-card">
+                                <div class="benefit-img">
+                                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=600" alt="IA">
+                                </div>
+                                <div class="benefit-body">
+                                    <h4>IA Propietaria</h4>
+                                    <p>Algoritmos desarrollados específicamente para residuos urbanos locales.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="benefit-card">
+                                <div class="benefit-img">
+                                    <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&q=80&w=600" alt="Trazabilidad">
+                                </div>
+                                <div class="benefit-body">
+                                    <h4>Trazabilidad</h4>
+                                    <p>Seguimiento 100% digital de cada residuo escaneado hasta su destino final.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="benefit-card">
+                                <div class="benefit-img">
+                                    <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&q=80&w=600" alt="Incentivos">
+                                </div>
+                                <div class="benefit-body">
+                                    <h4>Incentivos Directos</h4>
+                                    <p>Garantizamos que tu esfuerzo por reciclar se convierta en valor tangible.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-nav">
+                        <button class="carousel-btn prev" data-carousel="why-track"><i data-lucide="arrow-left"></i></button>
+                        <button class="carousel-btn next" data-carousel="why-track"><i data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEAM SECTION (REFAC) -->
+        <section id="equipo" class="section-padding bg-light">
+            <div class="container">
+                <div class="text-center reveal">
+                    <h2 class="section-title">Nuestro Equipo</h2>
+                    <p class="section-subtitle">Combinamos experiencia en tecnología y sostenibilidad.</p>
+                </div>
+                <div class="team-flex reveal">
+                    <div class="team-member">
+                        <div class="team-avatar">
+                            <img src="img/img-1-perosona-integrantedel equipo.jpeg" alt="Fundador">
+                        </div>
+                        <h4>Sara Mendoza</h4>
+                        <p>Fundador</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-avatar">
+                            <img src="img/img-2-perosona-integrantedel equipo.png" alt="Fundadora">
+                        </div>
+                        <h4>Carmen Soba</h4>
+                        <p>Fundadora</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL (REFAC) -->
+        <section class="cta-section section-padding text-center">
+            <div class="container reveal">
+                <h2>Únete a EcoRuta y comienza a generar impacto hoy</h2>
+                <p>La tecnología al servicio del medio ambiente. Crea tu cuenta en menos de un minuto.</p>
+                <a href="register.html" class="btn btn-primary btn-cta">Crear mi cuenta gratuita <i data-lucide="rocket"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contacto" class="footer">
+        <div class="container grid grid-4">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon white">
+                        <i data-lucide="leaf"></i>
+                    </div>
+                    <span class="logo-text">EcoRuta</span>
+                </div>
+                <p>Transformando el planeta, un residuo a la vez.</p>
+                <div class="social-links">
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                    <a href="#"><i data-lucide="linkedin"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4>Plataforma</h4>
+                <ul>
+                    <li><a href="#">Cómo funciona</a></li>
+                    <li><a href="#">Centros Cercanos</a></li>
+                    <li><a href="#">Recompensas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#">Privacidad</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contacto</h4>
+                <p>info@ecoruta.com</p>
+                <p>Santo Domingo, RD</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 EcoRuta. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
